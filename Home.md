@@ -16,7 +16,10 @@ Dans le cadre de mon projet, je commence par la langue des signes française (**
 # Benchmark (=Étude comparative / Étude de la concurrence)
 (Librairies, Plugging...)(Pour s'inspirer des autres afin d'améliorer et/ou créer des fonctionnalités), de proposer des fonctionnalités absentes de la concurrence -Montrer qu'on s'intéresse à l'existant, -Essayer de faire mieux, plus performant, moins cher, plus accessible ->Donner des idées de fonctionnalités, de charte graphique ->L'existant = source d'inspiration pour tout le chef d'œuvre
 * Sandrine Schwartz, sa conférence [Conférence LSF](https://www.paris-web.fr/2015/conf-surprise.php) dans Paris Web m'a aidé à comprendre : 
-   * quelles sont les difficultés de traduire en LSF ;
+   * quelles sont les difficultés de traduire en LSF (car il faut d'abord bien comprendre les dires des entendants;
+   * 
+   * la langue des signes évolue avec le temps & sans cesse évoluer ;
+   * la difficulté de le même signe 
 
 # Public, types d'utilisateur, personae
 Faut justifier si besoin d'administrateur
