@@ -13,7 +13,7 @@ Tout le monde peut venir l'enrichir, le corriger, ou y ajouter ses variantes ré
 
 ###### Dans le cadre de mon projet, je commence par la langue des signes française (**LSF**) qui fonctionne comme un moteur de recherche : il suffit de saisir un mot dans **Words Of Silence** pour qu'il propose, en vidéo, le signe associé et sa définition en LSF.
 
-# Benchmark (=Étude comparative), étude de la concurrence
+# Benchmark (=Étude comparative / étude de la concurrence)
 (Librairies, Plugging...)(Pour s'inspirer des autres afin d'améliorer et/ou créer des fonctionnalités), e proposer des fonctionnalités absentes de la concurrence -Montrer qu'on s'intéresse à l'existant, -Essayer de faire mieux, plus performant, moins cher, plus accessible ->Donner des idées de fonctionnalités, de charte graphique ->L'existant = source d'inspiration pour tout le chef d'œuvre
 
 # Public, types d'utilisateur, persona
