@@ -13,21 +13,24 @@ Tout le monde peut venir l'enrichir, le corriger, ou y ajouter ses variantes ré
 
 Dans le cadre de mon projet, je commence par la langue des signes française (**LSF**) qui fonctionne comme un moteur de recherche : il suffit de saisir un mot dans **Words Of Silence** pour qu'il propose, en vidéo, le signe associé et sa définition en LSF.
 
-# Benchmark (=Étude comparative / Étude de la concurrence)
-(Librairies, Plugging...)(Pour s'inspirer des autres afin d'améliorer et/ou créer des fonctionnalités), de proposer des fonctionnalités absentes de la concurrence -Montrer qu'on s'intéresse à l'existant, -Essayer de faire mieux, plus performant, moins cher, plus accessible ->Donner des idées de fonctionnalités, de charte graphique ->L'existant = source d'inspiration pour tout le chef d'œuvre.
+# Benchmark (= Étude comparative / Étude de la concurrence)
+> (Librairies, Plugging...)(Pour s'inspirer des autres afin d'améliorer et/ou créer des fonctionnalités), de proposer des fonctionnalités absentes de la concurrence -Montrer qu'on s'intéresse à l'existant, -Essayer de faire mieux, plus performant, moins cher, plus accessible ->Donner des idées de fonctionnalités, de charte graphique ->L'existant = source d'inspiration pour tout le chef d'œuvre.
 * Sandrine Schwartz, sa conférence [Conférence LSF](https://www.paris-web.fr/2015/conf-surprise.php) dans Paris Web m'a aidé à comprendre : 
    * quelles sont les difficultés de traduire en LSF (ex: intentions, intonations, explicites, implicites, jargon, acronymes, anglicisme, humour, etc) ;
-   * la langue des signes évolue avec le temps & sans cesse évoluer, ex: Firefox, Tweeter, HTML, etc ;
+   * la langue des signes évolue avec le temps & sans cesse évoluer, ex: Firefox, Tweeter, HTML, etc.
+* [sématos](http://www.sematos.eu/lsf.html)
+* [WIKISIGN](http://lsf.wikisign.org/wiki/Wikisign:Accueil)
 
-# Public, types d'utilisateur, personae
-* Faut justifier si besoin d'administrateur
- * Visiteur/Anonyme/Internaute: Identifie les utilisateurs qui ne sont pas authentifiés.
- * Utilisateur = ceux qui se sont inscrits.
+# Public / Types d'utilisateur / Personae
+* Faut justifier si besoin d'administrateur, c'est lui qui administre la plateforme (gérer les comptes utilisateurs). 
+* Visiteur/Anonyme/Internaute: Identifie les utilisateurs qui ne sont pas authentifiés.
+* Utilisateur = ceux qui se sont inscrits.
 
-# Administrateur qui administre la plateforme (gérer les comptes utilisateurs)
-**Principales fonctionnalités**
-* Créer un compte : qui peut créer un compte? Seulement les clients (acheteurs/entrepreneur)
-* S'authentifier : les clients & les comptables
+# Principales fonctionnalités
+* Rechercher un mot en LSF dans un moteur de recherche sur le site 
+ * On peut visiter le site & chercher un mot en LSF sans inscription ;
+* Créer un compte : pour retrouver les derniers recherches ;
+* S'authentifier : les inscrits.
 Consulter les offres d'emploi : Visiteurs
 Consulter les informations sur l'entreprise : visiteurs
 Consulter les informations sur les tarifs (pricing) : visiteurs
