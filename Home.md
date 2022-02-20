@@ -15,32 +15,35 @@ Dans le cadre de mon projet, je commence par la langue des signes française (**
 
 # Benchmark (= Étude comparative / Étude de la concurrence)
 > (Librairies, Plugging...)(Pour s'inspirer des autres afin d'améliorer et/ou créer des fonctionnalités), de proposer des fonctionnalités absentes de la concurrence -Montrer qu'on s'intéresse à l'existant, -Essayer de faire mieux, plus performant, moins cher, plus accessible ->Donner des idées de fonctionnalités, de charte graphique ->L'existant = source d'inspiration pour tout le chef d'œuvre.
-* Sandrine Schwartz, sa conférence [Conférence LSF](https://www.paris-web.fr/2015/conf-surprise.php) dans Paris Web m'a aidé à comprendre : 
+* **Sandrine Schwartz**, sa conférence [Conférence LSF](https://www.paris-web.fr/2015/conf-surprise.php) dans Paris Web m'a aidé à comprendre : 
    * quelles sont les difficultés de traduire en LSF (ex: intentions, intonations, explicites, implicites, jargon, acronymes, anglicisme, humour, etc) ;
-   * la langue des signes évolue avec le temps & sans cesse évoluer, ex: Firefox, Tweeter, HTML, etc.
-* [sématos](http://www.sematos.eu/lsf.html)
-* [WIKISIGN](http://lsf.wikisign.org/wiki/Wikisign:Accueil)
+   * la langue des signes évolue avec le temps & sans cesse évoluer, ex: Firefox, Tweeter, HTML, etc. <br/><br/>
+* **3 sites ont retenu mon attention** :
+   * [LeDicoElix](https://dico.elix-lsf.fr/)
+   * [sématos](http://www.sematos.eu/lsf.html)
+   * [WIKISIGN](http://lsf.wikisign.org/wiki/Wikisign:Accueil)
 
-# Public / Types d'utilisateur / Personae
-* Visiteur/Anonyme/Internaute: Identifie les utilisateurs qui ne sont pas authentifiés / inscrits.
-* Utilisateur = ceux qui se sont inscrits.
+# Public | Types d'utilisateur | Personae
+* Visiteur / Anonyme / Internaute : Identifie les utilisateurs qui ne sont pas authentifiés/inscrits.
+* Utilisateur : ceux qui se sont inscrits.
 * Administrateur : c'est celui qui administre la plateforme (gérer les comptes utilisateur, modifier, supprimer...)
 
 # Principales fonctionnalités
-* Rechercher un mot en LSF dans un moteur de recherche sur le site 
- * On peut visiter le site & chercher un mot en LSF sans inscription ;
-* Créer un compte : pour retrouver les derniers recherches ;
-* S'authentifier : les inscrits.
-* Consulter le site : Visiteurs
-* Consulter les informations sur le site : visiteurs
-Consulter les informations sur les tarifs (pricing) : visiteurs
-Créer un compte administrateur :il faut être administrateur
+* **Rechercher un mot en LSF dans un moteur de recherche sur le site**
+   * On peut visiter le site sans inscription : Visiteur
+   * On peut chercher un mot en LSF sans inscription : Visiteur <br/><br/>
+* **Créer un compte**
+   * S'authentifier : les inscrits.
+   * Retrouver les derniers recherches  le site : Utilisateur
+   * Consulter les informations sur le site : Utilisateur <br/><br/>
+* **Créer un compte administrateur :il faut être administrateur**
 
 # Cas d'utilisation
 Diagramme UML à produire.
 Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
-Zoning
-Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir... Expliquer Why? C quoi 1 zoning?
+
+# Zoning
+Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir... Expliquer Why? C quoi 1 zoning ?
 
 # Wireframe
 Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
@@ -56,15 +59,15 @@ Icinigraphie : icones, images (source "Creative Commons" libre de droit)
 CGU + Loren Ipsom
 
 # Pitch du projet
-Quoi (problème/besoin)
-Pr qui (utilisators/rôles)
-Comment (solution/réponse aux besoins)
-Objectif: Résumer tt ça en qqs phrases synthétiques (4/5phrases).
+**Objectif: Résumer tt ça en qqs phrases synthétiques (4/5phrases).**
+* Quoi (problème/besoin)
+* Pour qui (utilisators/rôles)
+* Comment (solution/réponse aux besoins)
 
 # Les utilisateurs de mon application
-Détailler "qui", les "rôles", "qui fait quoi" ds mon app?
-Ex: Administrateur: 1 rôle ki permet de tt faire ds l'app, comme éditer, modifier, supprimer n'importe quelles données.
+* Détailler "qui", les "rôles", "qui fait quoi" ds mon app ?
+   * Ex: Administrateur: 1 rôle ki permet de tt faire ds l'app, comme éditer, modifier, supprimer n'importe quelles données.
 
 # Identifier les principales fonctionnalités
-À ajouter ds le "dashboard" du repository.
+À ajouter dans le "dashboard" du repository.
 
