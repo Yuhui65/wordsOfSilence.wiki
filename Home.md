@@ -22,17 +22,17 @@ Dans le cadre de mon projet, je commence par la langue des signes française (**
 * [WIKISIGN](http://lsf.wikisign.org/wiki/Wikisign:Accueil)
 
 # Public / Types d'utilisateur / Personae
-* Faut justifier si besoin d'administrateur, c'est lui qui administre la plateforme (gérer les comptes utilisateurs). 
-* Visiteur/Anonyme/Internaute: Identifie les utilisateurs qui ne sont pas authentifiés.
+* Visiteur/Anonyme/Internaute: Identifie les utilisateurs qui ne sont pas authentifiés / inscrits.
 * Utilisateur = ceux qui se sont inscrits.
+* Administrateur : c'est celui qui administre la plateforme (gérer les comptes utilisateur, modifier, supprimer...)
 
 # Principales fonctionnalités
 * Rechercher un mot en LSF dans un moteur de recherche sur le site 
  * On peut visiter le site & chercher un mot en LSF sans inscription ;
 * Créer un compte : pour retrouver les derniers recherches ;
 * S'authentifier : les inscrits.
-Consulter les offres d'emploi : Visiteurs
-Consulter les informations sur l'entreprise : visiteurs
+* Consulter le site : Visiteurs
+* Consulter les informations sur le site : visiteurs
 Consulter les informations sur les tarifs (pricing) : visiteurs
 Créer un compte administrateur :il faut être administrateur
 
