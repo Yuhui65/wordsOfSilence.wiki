@@ -13,3 +13,53 @@ Tout le monde peut venir l'enrichir, le corriger, ou y ajouter ses variantes ré
 
 ###### Dans le cadre de mon projet, je commence par la langue des signes française (**LSF**) qui fonctionne comme un moteur de recherche : il suffit de saisir un mot dans **Words Of Silence** pour qu'il propose, en vidéo, le signe associé et sa définition en LSF.
 
+# Benchmark (=Étude comparative), étude de la concurrence
+(Librairies, Plugging...)(Pour s'inspirer des autres afin d'améliorer et/ou créer des fonctionnalités), e proposer des fonctionnalités absentes de la concurrence -Montrer qu'on s'intéresse à l'existant, -Essayer de faire mieux, plus performant, moins cher, plus accessible ->Donner des idées de fonctionnalités, de charte graphique ->L'existant = source d'inspiration pour tout le chef d'œuvre
+
+# Public, types d'utilisateur, persona
+Faut justifier si besoin d'administrateur
+Visiteur/Anonyme/Internaute: Identifie les utilisateurs qui ne sont pas authentifiés
+(Utilisateur de type) Comptable: qu'il soit interne ou externe, qu'il soit le chef d'entreprise lui-même
+Client : c'est celui qui paie, qui s'abonne à la plateforme
+Visiteur = utilisateur, comptable, chef d'entreprise
+Administrateur qui administre la plateforme (gérer les comptes utilisateurs,
+Principales fonctionalités
+Créer un compte : qui peut créer un compte? Seulement les clients (acheteurs/entrepreneur)
+S'authentifier : les clients & les comptables
+Consulter les offres d'emploi : Visiteurs
+Consulter les informations sur l'entreprise : visiteurs
+Consulter les informations sur les tarifs (pricing) : visiteurs
+Créer un compte administrateur :il faut être administrateur
+
+# Cas d'utilisation
+Diagramme UML à produire.
+Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+Zoning
+Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir... Expliquer Why? C quoi 1 zoning?
+
+# Wireframe
+Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+
+# Site map
+Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir... -Autre représenation du site map: Fichier XML, plan du site.
+
+# Charte graphique
+Typographie: choix des polices avec leurs variantes (italique, gras, +/- gras)
+Codes couleurs : ne pas choisir trop de couleurs & en rapport avec le public
+Contraste, accessibilité...
+Icinigraphie : icones, images (source "Creative Commons" libre de droit)
+CGU + Loren Ipsom
+
+# Pitch du projet
+Quoi (problème/besoin)
+Pr qui (utilisators/rôles)
+Comment (solution/réponse aux besoins)
+Objectif: Résumer tt ça en qqs phrases synthétiques (4/5phrases).
+
+# Les utilisateurs de mon application
+Détailler "qui", les "rôles", "qui fait quoi" ds mon app?
+Ex: Administrateur: 1 rôle ki permet de tt faire ds l'app, comme éditer, modifier, supprimer n'importe quelles données.
+
+# Identifier les principales fonctionnalités
+À ajouter ds le "dashboard" du repository.
+
