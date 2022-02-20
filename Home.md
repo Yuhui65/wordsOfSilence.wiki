@@ -38,7 +38,7 @@ Dans le cadre de mon projet, je commence par la langue des signes française (**
    * Consulter les informations sur le site : Utilisateur <br/><br/>
 * **Créer un compte administrateur :il faut être administrateur**
 
-# Cas d'utilisation | Diagramme UML à produire.
+# Cas d'utilisation | Diagramme UML
 * Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
 * Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 
