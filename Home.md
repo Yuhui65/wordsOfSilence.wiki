@@ -7,7 +7,7 @@ sous forme de vidéo ou graphique.
 Tout le monde peut venir l'enrichir, le corriger, ou y ajouter ses variantes régionales ! <br />
 
 > La langue des signes française (**LSF**) est la langue des signes utilisée par une partie des sourds de France et par une partie des sourds de Suisse.<br />
-> Mais savez-vous qu'elle existe en la langue des signes en québécois (**LSQ**), en belge Francophone(**LSFB**) ou encore la langue des signes Anglophone américaine (**ASL**) & britannique (**BSL**), etc.?<br /><br />
+> Mais savez-vous qu'elle existe en la langue des signes en Québécois (**LSQ**), en belge Francophone(**LSFB**) ou encore la langue des signes Anglophone Américaine (**ASL**) & Britannique (**BSL**), etc.?<br /><br />
 > Néanmoins, la **LSF** a au moins un dialecte connu ~la « **langue des signes de Marseille** », qui compte environ un millier de locuteurs entre Marseille, Toulon, La Ciotat et Salon-de-Provence.<br /> 
 > D'autres dialectes de la LSF (tels que ceux de Metz et de Nancy sont sous-documentés), mais il existe aussi la « **langue des signes de Lyon** », peu intelligible à partir de la LSF, pourrait ne pas en être un dialecte.<br />
 
@@ -38,25 +38,30 @@ Dans le cadre de mon projet, je commence par la langue des signes française (**
    * Consulter les informations sur le site : Utilisateur <br/><br/>
 * **Créer un compte administrateur :il faut être administrateur**
 
-# Cas d'utilisation
-Diagramme UML à produire.
-Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+# Cas d'utilisation | Diagramme UML à produire.
+* Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
+* Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 
 # Zoning
-Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir... Expliquer Why? C quoi 1 zoning ?
+* Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
+* Etapes, les choses ne sont pas dans n'importe quel ordre, définir... 
+   * Expliquer Why? C quoi 1 zoning ?
 
 # Wireframe
-Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+* Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
+* Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 
 # Site map
-Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. Etapes, les choses ne sont pas dans n'importe quel ordre, définir... -Autre représenation du site map: Fichier XML, plan du site.
+* Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
+* Etapes, les choses ne sont pas dans n'importe quel ordre, définir... 
+* Autre représentation du site map: Fichier XML, plan du site.
 
 # Charte graphique
-Typographie: choix des polices avec leurs variantes (italique, gras, +/- gras)
-Codes couleurs : ne pas choisir trop de couleurs & en rapport avec le public
-Contraste, accessibilité...
-Icinigraphie : icones, images (source "Creative Commons" libre de droit)
-CGU + Loren Ipsom
+* Typographie: choix des polices avec leurs variantes (italique, gras, +/- gras)
+* Codes couleurs : ne pas choisir trop de couleurs & en rapport avec le public
+* Contraste, accessibilité...
+* Iconographie : icones, images (source "Creative Commons" libre de droit)
+* CGU + Loren Ipsom
 
 # Pitch du projet
 **Objectif: Résumer tt ça en qqs phrases synthétiques (4/5phrases).**
