@@ -20,15 +20,14 @@ Dans le cadre de mon projet, je commence par la langue des signes française (**
    * la langue des signes évolue avec le temps & sans cesse évoluer, ex: Firefox, Tweeter, HTML, etc ;
 
 # Public, types d'utilisateur, personae
-Faut justifier si besoin d'administrateur
-Visiteur/Anonyme/Internaute: Identifie les utilisateurs qui ne sont pas authentifiés
-(Utilisateur de type) Comptable: qu'il soit interne ou externe, qu'il soit le chef d'entreprise lui-même
-Client : c'est celui qui paie, qui s'abonne à la plateforme
-Visiteur = utilisateur, comptable, chef d'entreprise
-Administrateur qui administre la plateforme (gérer les comptes utilisateurs,
-Principales fonctionalités
-Créer un compte : qui peut créer un compte? Seulement les clients (acheteurs/entrepreneur)
-S'authentifier : les clients & les comptables
+* Faut justifier si besoin d'administrateur
+ * Visiteur/Anonyme/Internaute: Identifie les utilisateurs qui ne sont pas authentifiés.
+ * Utilisateur = ceux qui se sont inscrits.
+
+# Administrateur qui administre la plateforme (gérer les comptes utilisateurs)
+**Principales fonctionnalités**
+* Créer un compte : qui peut créer un compte? Seulement les clients (acheteurs/entrepreneur)
+* S'authentifier : les clients & les comptables
 Consulter les offres d'emploi : Visiteurs
 Consulter les informations sur l'entreprise : visiteurs
 Consulter les informations sur les tarifs (pricing) : visiteurs
