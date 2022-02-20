@@ -7,7 +7,7 @@ sous forme de vidéo ou graphique.
 Tout le monde peut venir l'enrichir, le corriger, ou y ajouter ses variantes régionales ! <br />
 
 > La langue des signes française (**LSF**) est la langue des signes utilisée par une partie des sourds de France et par une partie des sourds de Suisse.<br />
-> Mais savez-vous qu'elle existe en la langue des signes en québécois (**LSQ**), en belge Francophone(**LSFB**) ou encore la langue des signes Anglophone américaine (**ASL**), britannique (**BSL**), etc.?<br /><br />
+> Mais savez-vous qu'elle existe en la langue des signes en québécois (**LSQ**), en belge Francophone(**LSFB**) ou encore la langue des signes Anglophone américaine (**ASL**) & britannique (**BSL**), etc.?<br /><br />
 > Néanmoins, la **LSF** a au moins un dialecte connu ~la « **langue des signes de Marseille** », qui compte environ un millier de locuteurs entre Marseille, Toulon, La Ciotat et Salon-de-Provence.<br /> 
 > D'autres dialectes de la LSF (tels que ceux de Metz et de Nancy sont sous-documentés), mais il existe aussi la « **langue des signes de Lyon** », peu intelligible à partir de la LSF, pourrait ne pas en être un dialecte.<br />
 
