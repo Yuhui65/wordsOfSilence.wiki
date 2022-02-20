@@ -1,4 +1,4 @@
-Bienvenue sur le Wiki de **Words Of Silence** !
+!
 # Résumé du projet
 **Words Of Silence** est un dictionnaire électronique de langue des signes.
 - L'application vise à permettre à tous les internautes qui ne connaissent pas la langue des signes de trouver immédiatement un mot en langue des signes
