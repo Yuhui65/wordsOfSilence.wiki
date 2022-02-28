@@ -1,4 +1,4 @@
-**Words Of Silence** est un dictionnaire électronique de langue des signes.
+**WordsOfSilence** est un dictionnaire électronique de langue des signes.
 - L'application vise à permettre à tous les internautes qui ne connaissent pas la langue des signes de trouver immédiatement un mot en langue des signes
 sous forme de vidéo ou graphique.
 - C'est une plateforme multi-langues & participative.<br />
