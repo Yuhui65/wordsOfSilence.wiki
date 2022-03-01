@@ -1,9 +1,9 @@
-**Words Of Silence** est un dictionnaire électronique de langue des signes (LSF).
+**Words Of Silence** est un dictionnaire électronique de langue des signes (**LSF**).
 - L'application vise à permettre à tous les internautes qui ne connaissent pas la langue des signes de trouver immédiatement un mot en langue des signes
 sous forme de vidéo.
 - C'est une plateforme multi-langues & participative.<br />
 Tout le monde peut venir l'enrichir, le corriger, ou y ajouter ses variantes régionales ! <br />
-- Dans le cadre de mon projet, je commence par la langue des signes française (LSF) qui fonctionne comme un moteur de recherche : <br/>
+- Dans le cadre de mon projet, je commence par la langue des signes française (**LSF**) qui **fonctionne comme un moteur de recherche** : <br/>
 Il suffit de saisir un mot dans Words Of Silence pour qu'il propose, en vidéo, le signe associé en vidéo LSF.
 
 > La langue des signes française (**LSF**) est la langue des signes utilisée par une partie des sourds de France et par une partie des sourds de Suisse.<br />
@@ -12,7 +12,13 @@ Il suffit de saisir un mot dans Words Of Silence pour qu'il propose, en vidéo, 
 > D'autres dialectes de la LSF (tels que ceux de Metz et de Nancy sont sous-documentés), mais il existe aussi la « **langue des signes de Lyon** », peu intelligible à partir de la LSF, pourrait ne pas en être un dialecte.<br />
 
 ## Benchmark | Étude comparative | Étude de la concurrence
-> (Librairies, Plugging...)(Pour s'inspirer des autres afin d'améliorer et/ou créer des fonctionnalités), de proposer des fonctionnalités absentes de la concurrence -Montrer qu'on s'intéresse à l'existant, -Essayer de faire mieux, plus performant, moins cher, plus accessible ->Donner des idées de fonctionnalités, de charte graphique ->L'existant = source d'inspiration pour tout le chef d'œuvre.
+>(Librairies, Plugging...)<br/>
+>- Pour s'inspirer des autres afin d'améliorer et/ou créer des fonctionnalités
+>- Proposer des fonctionnalités absentes de la concurrence 
+>- Montrer qu'on s'intéresse à l'existant
+>-Essayer de faire mieux, plus performant, moins cher, plus accessible 
+>- Donner des idées de fonctionnalités, de charte graphique 
+>- L'existant = source d'inspiration pour tout le chef d'œuvre.
 * **Sandrine Schwartz**, sa conférence [Conférence LSF](https://www.paris-web.fr/2015/conf-surprise.php) dans Paris Web m'a aidé à comprendre : 
    * quelles sont les difficultés de traduire en LSF (ex: intentions, intonations, explicites, implicites, jargon, acronymes, anglicisme, humour, etc) ;
    * la langue des signes évolue avec le temps & sans cesse évoluer, ex: Firefox, Tweeter, HTML, etc. <br/><br/>
@@ -53,7 +59,8 @@ Ex: Administrateur: 1 rôle ki permet de tt faire ds l'app, comme éditer, modif
 **Zoning**
 * Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
 * Etapes les choses ne sont pas dans n'importe quel ordre, définir... <br/>
-Expliquer Why? C quoi 1 Zoning ?
+Expliquer Why? C quoi 1 Zoning ?<br/>
+
 **Wireframe**
 * Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
 * Etapes les choses ne sont pas dans n'importe quel ordre, définir...<br/>
