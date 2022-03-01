@@ -50,11 +50,11 @@ Ex: Administrateur: 1 rôle ki permet de tt faire ds l'app, comme éditer, modif
 * Autre représentation du site map: Fichier XML, plan du site.
 
 ## Maquettage
-### Zoning
+**Zoning**
 * Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
 * Etapes les choses ne sont pas dans n'importe quel ordre, définir... <br/>
 Expliquer Why? C quoi 1 Zoning ?
-### Wireframe
+**Wireframe**
 * Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
 * Etapes les choses ne sont pas dans n'importe quel ordre, définir...<br/>
 Expliquer Why? C quoi 1 Wireframe ?
