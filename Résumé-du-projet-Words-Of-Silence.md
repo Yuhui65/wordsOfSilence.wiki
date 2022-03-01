@@ -1,4 +1,4 @@
-#### Words Of Silence est un dictionnaire électronique de langue des signes (LSF).
+**Words Of Silence** est un dictionnaire électronique de langue des signes (LSF).
 - L'application vise à permettre à tous les internautes qui ne connaissent pas la langue des signes de trouver immédiatement un mot en langue des signes
 sous forme de vidéo.
 - C'est une plateforme multi-langues & participative.<br />
@@ -22,7 +22,7 @@ Il suffit de saisir un mot dans Words Of Silence pour qu'il propose, en vidéo, 
    * [WIKISIGN](http://lsf.wikisign.org/wiki/Wikisign:Accueil)
 
 ## Public | Types d'utilisateur | Personae
-### Les utilisateurs de mon application
+**Les utilisateurs de mon application**
 > Détailler "qui", les "rôles", "qui fait quoi" ds mon app ?<br/>
 Ex: Administrateur: 1 rôle ki permet de tt faire ds l'app, comme éditer, modifier, supprimer n'importe quelles données.
 * Visiteur / Anonyme / Internaute : Identifie les utilisateurs qui ne sont pas authentifiés/inscrits.
@@ -30,7 +30,7 @@ Ex: Administrateur: 1 rôle ki permet de tt faire ds l'app, comme éditer, modif
 * Administrateur : c'est celui qui administre la plateforme (gérer les comptes utilisateur, modifier, supprimer...)
 
 ## Principales fonctionnalités
-### Identifier les principales fonctionnalités à ajouter dans le "dashboard" du repository.
+**Identifier les principales fonctionnalités à ajouter dans le "dashboard" du repository**
 * **Rechercher un mot en LSF dans un moteur de recherche sur le site**
    * On peut visiter le site sans inscription : Visiteur
    * On peut chercher un mot en LSF sans inscription : Visiteur <br/><br/>
