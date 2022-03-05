@@ -32,8 +32,8 @@ Il suffit de saisir un mot dans Words Of Silence pour qu'il propose, en vidéo, 
 **Les utilisateurs de mon application**
 > Détailler "qui", les "rôles", "qui fait quoi" ds mon app ?<br/>
 Ex: Administrateur: 1 rôle ki permet de tt faire ds l'app, comme éditer, modifier, supprimer n'importe quelles données.
-* Visiteur / Anonyme / Internaute : Identifie les utilisateurs qui ne sont pas authentifiés/inscrits.
-* Utilisateur : ceux qui se sont inscrits.
+* Visiteur : Internaute (anonyme), des utilisateurs qui ne sont pas authentifiés ou inscrits.
+* Utilisateur : ceux qui se sont authentifiés ou inscrits.
 * Administrateur : c'est celui qui administre la plateforme (gérer les comptes utilisateur, modifier, supprimer...)
 
 ## Principales fonctionnalités
