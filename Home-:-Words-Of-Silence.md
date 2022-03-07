@@ -22,7 +22,7 @@ Il suffit de saisir un mot dans Words Of Silence pour qu'il propose, en vidéo, 
 >- L'existant = source d'inspiration pour tout le chef d'œuvre.
 * **Sandrine Schwartz**, sa conférence [Conférence LSF](https://www.paris-web.fr/2015/conf-surprise.php) dans Paris Web m'a aidé à comprendre : 
    * quelles sont les difficultés de traduire en LSF (ex: intentions, intonations, explicites, implicites, jargon, acronymes, anglicisme, humour, etc) ;
-   * la langue des signes évolue avec le temps & sans cesse évoluer, ex: Firefox, Tweeter, HTML, etc. <br/><br/>
+   * la langue des signes évolue avec le temps & sans cesse évoluer, ex: Firefox, Twitter, HTML, etc. <br/><br/>
 * **3 sites ont retenu mon attention** :
    * [LeDicoElix](https://dico.elix-lsf.fr/)
    * [sématos](http://www.sematos.eu/lsf.html)
